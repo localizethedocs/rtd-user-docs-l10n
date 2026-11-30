@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-10-26 13:01:39 +0100",
-      "hash" : "9af61db775efca367133aca048584a60f7a5e669",
-      "title" : "Version: show duplicated version slug when renaming (#13438)"
+      "date" : "2026-11-30 10:54:28 -0500",
+      "hash" : "3f17972d9c1f68f02bf968dd3cd5e349e4d50991",
+      "title" : "Claude: add security advisory skill (#13557)"
     }
   },
   "type" : "branch",
