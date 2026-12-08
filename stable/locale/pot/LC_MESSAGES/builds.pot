@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Read the Docs user documentation stable\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-27 13:52+0000\n"
+"POT-Creation-Date: 2026-12-08 20:08+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -208,11 +208,11 @@ msgid ""
 "A *cancelled* build is a build that was triggered as usual, but was stopped "
 "before it finished. Cancelled builds appear in your build history with the "
 "*Cancelled* state. Cancelling builds allows your team to speed up review "
-"times and also help us reduce server costs and our environmental footprint."
+"times and also helps us reduce server costs and our environmental footprint."
 msgstr ""
 
 #: ../../../builds.rst:109
-msgid "A couple common reasons you might want to cancel builds are:"
+msgid "A couple of common reasons you might want to cancel builds are:"
 msgstr ""
 
 #: ../../../builds.rst:111
@@ -307,7 +307,7 @@ msgstr ""
 #: ../../../builds.rst:156
 msgid ""
 "If your project has been disabled due to consecutive build failures, you'll "
-"need to re-enable from your project settings. Make sure to fix the "
+"need to re-enable builds from your project settings. Make sure to fix the "
 "underlying issue to avoid being disabled again."
 msgstr ""
 
