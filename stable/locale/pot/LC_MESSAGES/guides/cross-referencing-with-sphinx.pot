@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Read the Docs user documentation stable\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-27 13:52+0000\n"
+"POT-Creation-Date: 2026-12-08 20:08+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -204,8 +204,8 @@ msgstr ""
 
 #: ../../../guides/cross-referencing-with-sphinx.rst:105
 msgid ""
-"Then the reference will be rendered as: `some disadvantages <target to "
-"paragraph>`_."
+"Then the reference will be rendered as: :ref:`some disadvantages <target to "
+"paragraph>`."
 msgstr ""
 
 #: ../../../guides/cross-referencing-with-sphinx.rst:107

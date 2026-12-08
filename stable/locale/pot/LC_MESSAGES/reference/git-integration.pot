@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Read the Docs user documentation stable\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-27 13:52+0000\n"
+"POT-Creation-Date: 2026-12-08 20:08+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -274,7 +274,7 @@ msgstr ""
 
 #: ../../../reference/git-integration.rst:134
 msgid ""
-"When using our :ref:`reference/git-integration:GitHub App`, If the original "
+"When using our :ref:`reference/git-integration:GitHub App`, if the original "
 "user who connected the repository to Read the Docs loses access to the "
 "project or repository, the GitHub App will still have access to the "
 "repository, and the integrations will continue to work."
@@ -592,60 +592,116 @@ msgid ""
 msgstr ""
 
 #: ../../../reference/git-integration.rst:290
-msgid "Features"
+msgid "Connecting your account and installing the app"
 msgstr ""
 
 #: ../../../reference/git-integration.rst:292
+msgid "Using the GitHub App takes two separate steps:"
+msgstr ""
+
+#: ../../../reference/git-integration.rst:294
+msgid "Connect your GitHub account"
+msgstr ""
+
+#: ../../../reference/git-integration.rst:295
+msgid ""
+"Happens when you sign up or log in to Read the Docs with GitHub. This "
+"identifies you on Read the Docs, but doesn't give Read the Docs access to "
+"any repository."
+msgstr ""
+
+#: ../../../reference/git-integration.rst:297
+msgid "Install the GitHub App"
+msgstr ""
+
+#: ../../../reference/git-integration.rst:298
+msgid ""
+"Happens on GitHub, on your personal account or on an organization. This is "
+"what gives Read the Docs access to the repositories you select."
+msgstr ""
+
+#: ../../../reference/git-integration.rst:301
+msgid ""
+"If you connected your account but your repositories don't show up when "
+"adding a project, the app is probably not installed yet, or it doesn't have "
+"access to those repositories."
+msgstr ""
+
+#: ../../../reference/git-integration.rst:305
+msgid "Features"
+msgstr ""
+
+#: ../../../reference/git-integration.rst:307
 msgid ""
 "When using GitHub, Read the Docs uses a GitHub App to interact with your "
 "repositories. This has the following benefits over using an OAuth "
 "application:"
 msgstr ""
 
-#: ../../../reference/git-integration.rst:295
+#: ../../../reference/git-integration.rst:310
 msgid ""
 "More control over which repositories Read the Docs can access. You don't "
 "need to grant access to all your repositories in order to create an account "
 "or connect a project to a single repository."
 msgstr ""
 
-#: ../../../reference/git-integration.rst:297
+#: ../../../reference/git-integration.rst:312
 msgid ""
 "No need to create webhooks on your repositories. The GitHub App subscribes "
 "to all required events when you install it."
 msgstr ""
 
-#: ../../../reference/git-integration.rst:299
+#: ../../../reference/git-integration.rst:314
 msgid ""
 "No need to create a deploy key on your repository (|com_brand| only). The "
-"GitHub App can clone your private repositories using a temporal token."
+"GitHub App can clone your private repositories using a temporary token."
 msgstr ""
 
-#: ../../../reference/git-integration.rst:301
+#: ../../../reference/git-integration.rst:316
 msgid ""
 "If the original user who connected the repository to Read the Docs loses "
 "access to the project or repository, the GitHub App will still have access "
 "to the repository."
 msgstr ""
 
-#: ../../../reference/git-integration.rst:303
+#: ../../../reference/git-integration.rst:318
 msgid ""
 "You can revoke access to the GitHub App at any time from your GitHub "
 "settings."
 msgstr ""
 
-#: ../../../reference/git-integration.rst:304
+#: ../../../reference/git-integration.rst:319
 msgid ""
 "Never out of sync with changes on your repository. The GitHub App subscribes "
 "to all required events and will always keep your project up to date with "
 "your repository."
 msgstr ""
 
-#: ../../../reference/git-integration.rst:308
+#: ../../../reference/git-integration.rst:322
+msgid ""
+"The following features are only available for projects connected through the "
+"GitHub App:"
+msgstr ""
+
+#: ../../../reference/git-integration.rst:324
+msgid ""
+":ref:`Build overview comment on pull requests <visual-diff:Show build "
+"overview in pull requests>`, with a link to the preview and the list of "
+"files changed."
+msgstr ""
+
+#: ../../../reference/git-integration.rst:326
+msgid ""
+":ref:`Webhook filters <automation-rules:Webhook filters>` in automation "
+"rules, for example to :doc:`skip builds </guides/build/skip-or-cancel-"
+"builds>` when no documentation files changed."
+msgstr ""
+
+#: ../../../reference/git-integration.rst:330
 msgid "Adding a project from a repository"
 msgstr ""
 
-#: ../../../reference/git-integration.rst:310
+#: ../../../reference/git-integration.rst:332
 msgid ""
 "To add a project from a repository, you need to install the Read the Docs "
 "GitHub App and grant access to that repository. Use the links below to "
@@ -653,25 +709,25 @@ msgid ""
 "**Read the Docs account**."
 msgstr ""
 
-#: ../../../reference/git-integration.rst:315
-#: ../../../reference/git-integration.rst:330
-#: ../../../reference/git-integration.rst:374
-#: ../../../reference/git-integration.rst:421
+#: ../../../reference/git-integration.rst:337
+#: ../../../reference/git-integration.rst:352
+#: ../../../reference/git-integration.rst:396
+#: ../../../reference/git-integration.rst:443
 msgid ""
 "`Read the Docs Community <https://github.com/apps/read-the-docs-community/"
 "installations/new/>`__"
 msgstr ""
 
-#: ../../../reference/git-integration.rst:316
-#: ../../../reference/git-integration.rst:331
-#: ../../../reference/git-integration.rst:375
-#: ../../../reference/git-integration.rst:422
+#: ../../../reference/git-integration.rst:338
+#: ../../../reference/git-integration.rst:353
+#: ../../../reference/git-integration.rst:397
+#: ../../../reference/git-integration.rst:444
 msgid ""
 "`Read the Docs Business <https://github.com/apps/read-the-docs-business/"
 "installations/new/>`__"
 msgstr ""
 
-#: ../../../reference/git-integration.rst:318
+#: ../../../reference/git-integration.rst:340
 msgid ""
 "Once you have installed the GitHub App, in Read the Docs, click on "
 "the :guilabel:`Projects` tab, and click on :guilabel:`Add project`, search "
@@ -679,11 +735,11 @@ msgid ""
 "instructions from there."
 msgstr ""
 
-#: ../../../reference/git-integration.rst:322
+#: ../../../reference/git-integration.rst:344
 msgid "Connect a repository to an existing project"
 msgstr ""
 
-#: ../../../reference/git-integration.rst:324
+#: ../../../reference/git-integration.rst:346
 msgid ""
 "In case you manually added a project on Read the Docs, or if you want to "
 "connect your project to a different repository, you need to install the Read "
@@ -693,98 +749,98 @@ msgid ""
 "the Docs**."
 msgstr ""
 
-#: ../../../reference/git-integration.rst:333
+#: ../../../reference/git-integration.rst:355
 msgid ""
-"Once you have installed the GitHub App, go to the :guilabel:`Settings` page "
-"of the project in Read the Docs, and select the repository you want to "
-"connect from the :guilabel:`Connected repository` dropdown."
+"Once you have installed the GitHub App, go to your "
+"project's :menuselection:`Settings` in Read the Docs, and select the "
+"repository you want to connect from the :guilabel:`Connected repository` "
+"dropdown."
 msgstr ""
 
-#: ../../../reference/git-integration.rst:337
+#: ../../../reference/git-integration.rst:359
 msgid "Manually migrating a project"
 msgstr ""
 
-#: ../../../reference/git-integration.rst:339
+#: ../../../reference/git-integration.rst:361
 msgid ""
 "We recommend using the migration page to migrate your projects from the old "
 "OAuth application to the new GitHub App."
 msgstr ""
 
-#: ../../../reference/git-integration.rst:341
+#: ../../../reference/git-integration.rst:363
 msgid ""
 "`Read the Docs Community <https://app.readthedocs.org/accounts/migrate-to-"
 "github-app/>`__"
 msgstr ""
 
-#: ../../../reference/git-integration.rst:342
+#: ../../../reference/git-integration.rst:364
 msgid ""
 "`Read the Docs Business <https://app.readthedocs.com/accounts/migrate-to-"
 "github-app/>`__"
 msgstr ""
 
-#: ../../../reference/git-integration.rst:344
+#: ../../../reference/git-integration.rst:366
 msgid ""
 "But in case you need to manually migrate a project, you can follow these "
 "steps:"
 msgstr ""
 
-#: ../../../reference/git-integration.rst:347
+#: ../../../reference/git-integration.rst:369
 msgid ""
-"Go to the :guilabel:`Settings` page of your Read the Docs project, and click "
-"on the :guilabel:`Integrations` tab in Read the Docs, and delete all the "
-"integrations that are listed there."
+"Go to your Read the Docs project's :menuselection:`Settings --> "
+"Integrations`, and delete all the integrations that are listed there."
 msgstr ""
 
-#: ../../../reference/git-integration.rst:349
+#: ../../../reference/git-integration.rst:371
 msgid ""
 "Go to the settings page of your GitHub repository, click on the "
 "GitHub :guilabel:`Webhooks` tab, and delete all the webhooks with URLs that "
 "start with:"
 msgstr ""
 
-#: ../../../reference/git-integration.rst:352
+#: ../../../reference/git-integration.rst:374
 msgid ""
 "``https://readthedocs.org/api/v2/webhook/<your-project-slug>`` or ``https://"
 "app.readthedocs.org/api/v2/webhook/<your-project-slug>`` for Read the Docs "
 "Community."
 msgstr ""
 
-#: ../../../reference/git-integration.rst:353
+#: ../../../reference/git-integration.rst:375
 msgid ""
 "``https://readthedocs.com/api/v2/webhook/<your-project-slug>`` or ``https://"
 "app.readthedocs.com/api/v2/webhook/<your-project-slug>`` for Read the Docs "
 "Business."
 msgstr ""
 
-#: ../../../reference/git-integration.rst:355
+#: ../../../reference/git-integration.rst:377
 msgid ""
 "For projects using Read the Docs Business, go to the settings page of your "
 "GitHub repository, click on the GitHub :guilabel:`Deploy keys` tab, and "
-"delete the deploy with a title matching the format ``support@readthedocs.com "
-"(<your-project-slug>)``."
+"delete the deploy key with a title matching the format "
+"``support@readthedocs.com (<your-project-slug>)``."
 msgstr ""
 
-#: ../../../reference/git-integration.rst:358
+#: ../../../reference/git-integration.rst:380
 msgid ""
 ":ref:`Connect the project to the repository <reference/git-"
 "integration:Connect a repository to an existing project>`."
 msgstr ""
 
-#: ../../../reference/git-integration.rst:361
+#: ../../../reference/git-integration.rst:383
 msgid "Revoking access"
 msgstr ""
 
-#: ../../../reference/git-integration.rst:365
+#: ../../../reference/git-integration.rst:387
 msgid ""
 "If you revoke access to the GitHub App with any of the methods below, all "
 "projects linked to that repository will stop working, but the projects and "
-"its documentation will still be available. If you grant access to the "
+"their documentation will still be available. If you grant access to the "
 "repository again, you will need to :ref:`manually connect your project to "
 "the repository <reference/git-integration:Connect a repository to an "
 "existing project>`."
 msgstr ""
 
-#: ../../../reference/git-integration.rst:371
+#: ../../../reference/git-integration.rst:393
 msgid ""
 "You can revoke access to the Read the Docs GitHub App at any time from your "
 "GitHub settings. All revocation options happen from your **account or "
@@ -792,47 +848,47 @@ msgid ""
 "you decide to reconnect a project."
 msgstr ""
 
-#: ../../../reference/git-integration.rst:377
+#: ../../../reference/git-integration.rst:399
 msgid "There are three ways to revoke access to the Read the Docs GitHub App:"
 msgstr ""
 
-#: ../../../reference/git-integration.rst:379
+#: ../../../reference/git-integration.rst:401
 msgid "Revoke access to one or more repositories:"
 msgstr ""
 
-#: ../../../reference/git-integration.rst:380
+#: ../../../reference/git-integration.rst:402
 msgid ""
 "Remove the repositories from the list of repositories that the GitHub App "
 "has access to."
 msgstr ""
 
-#: ../../../reference/git-integration.rst:381
+#: ../../../reference/git-integration.rst:403
 msgid "Suspend the GitHub App:"
 msgstr ""
 
-#: ../../../reference/git-integration.rst:382
+#: ../../../reference/git-integration.rst:404
 msgid ""
 "This will suspend the GitHub App and revoke access to all repositories. The "
 "installation and configuration will still be available, and you can re-"
 "enable the GitHub App at any time."
 msgstr ""
 
-#: ../../../reference/git-integration.rst:385
+#: ../../../reference/git-integration.rst:407
 msgid "Uninstall the GitHub App:"
 msgstr ""
 
-#: ../../../reference/git-integration.rst:386
+#: ../../../reference/git-integration.rst:408
 msgid ""
 "This will uninstall the GitHub App and revoke access to all repositories. "
 "The installation and configuration will be removed, and you will need to re-"
 "install the GitHub App and reconfigure it to use it again."
 msgstr ""
 
-#: ../../../reference/git-integration.rst:391
+#: ../../../reference/git-integration.rst:413
 msgid "Security"
 msgstr ""
 
-#: ../../../reference/git-integration.rst:393
+#: ../../../reference/git-integration.rst:415
 msgid ""
 "When cloning private repositories (|com_brand| only) Read the Docs creates "
 "an `installation access token <https://docs.github.com/en/rest/apps/apps?"
@@ -843,7 +899,7 @@ msgid ""
 "scoped to the repository to be cloned."
 msgstr ""
 
-#: ../../../reference/git-integration.rst:398
+#: ../../../reference/git-integration.rst:420
 msgid ""
 "This token is valid for one hour and GitHub automatically grants read access "
 "to the `metadata permission <https://docs.github.com/en/rest/authentication/"
@@ -855,52 +911,66 @@ msgid ""
 "only trusted users are able to trigger builds on your project."
 msgstr ""
 
-#: ../../../reference/git-integration.rst:407
+#: ../../../reference/git-integration.rst:429
 msgid ""
 "If your repository is public, Read the Docs will not create an installation "
 "access token."
 msgstr ""
 
-#: ../../../reference/git-integration.rst:411
+#: ../../../reference/git-integration.rst:433
 msgid ""
 "The build log page is publicly accessible only if your project and version "
 "to build are marked as public. See more in :doc:`/commercial/privacy-level`."
 msgstr ""
 
-#: ../../../reference/git-integration.rst:415
+#: ../../../reference/git-integration.rst:437
 msgid "Troubleshooting"
 msgstr ""
 
-#: ../../../reference/git-integration.rst:417
+#: ../../../reference/git-integration.rst:439
 msgid "Repository not found in the repository list"
 msgstr ""
 
-#: ../../../reference/git-integration.rst:418
+#: ../../../reference/git-integration.rst:440
 msgid ""
 "Make sure you have installed the corresponding GitHub App in your GitHub "
 "account or organization, and have granted access to the repository your "
 "project will be connected to."
 msgstr ""
 
-#: ../../../reference/git-integration.rst:424
+#: ../../../reference/git-integration.rst:446
 msgid ""
 "If you still can't see the repository in the list, you may need to wait a "
 "couple of minutes and refresh the page, or click on the \"Refresh your "
 "repositories\" button on the project creation page."
 msgstr ""
 
-#: ../../../reference/git-integration.rst:428
+#: ../../../reference/git-integration.rst:450
+msgid "Installation on an organization is pending"
+msgstr ""
+
+#: ../../../reference/git-integration.rst:451
+msgid ""
+"If you aren't an owner of the GitHub organization, GitHub sends an "
+"installation request to the organization owners instead of installing the "
+"app. Read the Docs can't access the organization's repositories until an "
+"owner approves the request. See GitHub's docs on `requesting a GitHub App "
+"for your organization <https://docs.github.com/en/apps/using-github-apps/"
+"requesting-a-github-app-from-your-organization-owner>`__."
+msgstr ""
+
+#: ../../../reference/git-integration.rst:456
 msgid "Repository is in the list, but isn't usable"
 msgstr ""
 
-#: ../../../reference/git-integration.rst:429
+#: ../../../reference/git-integration.rst:457
 msgid ""
 "Make sure you have admin access to the repository you are trying to use for "
 "your project. If you are using |org_brand|, make sure your project is "
 "public, or use |com_brand| to create projects from private repositories."
 msgstr ""
 
-#: ../../../reference/git-integration.rst:433
+#: ../../../reference/git-integration.rst:461
 msgid ""
 "If you still can't use the repository for your project, you may need to wait "
 "a couple of minutes and refresh the page, or click on the \"Refresh your "

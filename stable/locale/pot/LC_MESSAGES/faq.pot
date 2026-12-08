@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Read the Docs user documentation stable\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-11-11 08:24+0000\n"
+"POT-Creation-Date: 2026-12-08 20:08+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -39,7 +39,7 @@ msgstr ""
 
 #: ../../../faq.rst:28
 msgid ""
-"First, you should check out the :guilabel:`Builds` tab of your project. By "
+"First, you should check out your project's :menuselection:`Builds` tab. By "
 "clicking on the failing step, you will be able to see details that can lead "
 "to resolutions to your build error."
 msgstr ""
@@ -62,7 +62,7 @@ msgstr ""
 msgid "Other FAQ entries"
 msgstr ""
 
-#: ../../../faq.rst:41 ../../../faq.rst:134
+#: ../../../faq.rst:41
 msgid ""
 ":ref:`faq:How do I add additional software dependencies for my documentation?"
 "`"
@@ -84,10 +84,11 @@ msgstr ""
 #: ../../../faq.rst:52
 msgid ""
 "This happens because the build system does not have the dependencies for "
-"building your project, such as C libraries needed by some Python packages (e."
-"g. ``libevent`` or ``mysql``). For libraries that cannot be :ref:`installed "
-"via apt <config-file/v2:build.apt_packages>` in the builder there is another "
-"way to successfully build the documentation despite missing dependencies."
+"building your project, such as C libraries needed by some Python packages "
+"(e.g. ``libevent`` or ``mysql``). For libraries that cannot "
+"be :ref:`installed via apt <config-file/v2:build.apt_packages>` in the "
+"builder there is another way to successfully build the documentation despite "
+"missing dependencies."
 msgstr ""
 
 #: ../../../faq.rst:58
@@ -104,7 +105,7 @@ msgstr ""
 
 #: ../../../faq.rst:68
 msgid ""
-"You can put your docs wherever your want on your repository. However, you "
+"You can put your docs wherever you want in your repository. However, you "
 "will need to tell Read the Docs where your Sphinx's (i.e. ``conf.py``) or "
 "MkDocs' (i.e. ``mkdocs.yml``) configuration file lives in order to build "
 "your documentation."
@@ -224,23 +225,24 @@ msgid ""
 "Reference for adding Debian packages with apt for the Ubuntu-based builders"
 msgstr ""
 
-#: ../../../faq.rst:135
+#: ../../../faq.rst:134
 msgid ""
 ":ref:`faq:Why do I get import errors from libraries depending on C modules?`"
 msgstr ""
 
-#: ../../../faq.rst:139
+#: ../../../faq.rst:138
 msgid "How do I change behavior when building with Read the Docs?"
 msgstr ""
 
-#: ../../../faq.rst:141
+#: ../../../faq.rst:140
 msgid ""
 "When Read the Docs builds your project, it sets the :envvar:`READTHEDOCS` "
-"environment variable to the string ``'True'``. So within your Sphinx :file:"
-"`conf.py` file, you can vary the behavior based on this. For example:"
+"environment variable to the string ``'True'``. So within your "
+"Sphinx :file:`conf.py` file, you can vary the behavior based on this. For "
+"example:"
 msgstr ""
 
-#: ../../../faq.rst:145
+#: ../../../faq.rst:144
 msgid ""
 "import os\n"
 "\n"
@@ -251,81 +253,81 @@ msgid ""
 "    html_theme = \"nature\""
 msgstr ""
 
-#: ../../../faq.rst:155
+#: ../../../faq.rst:154
 msgid ""
 "The :envvar:`READTHEDOCS` variable is also available in the Sphinx build "
 "environment, and will be set to ``True`` when building on Read the Docs:"
 msgstr ""
 
-#: ../../../faq.rst:159
+#: ../../../faq.rst:158
 msgid ""
 "{% if READTHEDOCS %}\n"
 "Woo\n"
 "{% endif %}"
 msgstr ""
 
-#: ../../../faq.rst:167
+#: ../../../faq.rst:166
 msgid "I want comments in my docs"
 msgstr ""
 
-#: ../../../faq.rst:169
+#: ../../../faq.rst:168
 msgid ""
 "Read the Docs doesn't have explicit support for this. That said, a tool like "
 "`Disqus`_ (and the `sphinxcontrib-disqus`_ plugin) can be used for this "
 "purpose on Read the Docs."
 msgstr ""
 
-#: ../../../faq.rst:176
+#: ../../../faq.rst:175
 msgid "Can I remove advertising from my documentation?"
 msgstr ""
 
-#: ../../../faq.rst:178
+#: ../../../faq.rst:177
 msgid ""
-"Yes. See :ref:`Opting out of advertising <advertising/ethical-advertising:"
-"Opting Out>`."
+"Yes. See :ref:`Opting out of advertising <advertising/ethical-"
+"advertising:Opting Out>`."
 msgstr ""
 
-#: ../../../faq.rst:182
+#: ../../../faq.rst:181
 msgid "How do I change my project slug (the URL your docs are served at)?"
 msgstr ""
 
-#: ../../../faq.rst:184
+#: ../../../faq.rst:183
 msgid ""
 "We don't support allowing folks to change the slug for their project. You "
 "can update the name which is shown on the site, but not the actual URL that "
-"documentation is served."
+"documentation is served at."
 msgstr ""
 
-#: ../../../faq.rst:188
+#: ../../../faq.rst:187
 msgid ""
 "The main reason for this is that all existing URLs to the content will "
 "break. You can delete and re-create the project with the proper name to get "
 "a new slug, but you really shouldn't do this if you have existing inbound "
-"links, as it `breaks the internet <http://www.w3.org/Provider/Style/URI."
-"html>`_."
+"links, as it `breaks the internet <http://www.w3.org/Provider/Style/"
+"URI.html>`_."
 msgstr ""
 
-#: ../../../faq.rst:193
+#: ../../../faq.rst:192
 msgid ""
 "Instead, you can consider *migrating your documentation to another domain* "
 "with :doc:`/user-defined-redirects`."
 msgstr ""
 
-#: ../../../faq.rst:196
+#: ../../../faq.rst:195
 msgid ""
-"If that isn't enough, you can request the change sending an email to "
+"If that isn't enough, you can request the change by sending an email to "
 "support@readthedocs.org."
 msgstr ""
 
-#: ../../../faq.rst:200
+#: ../../../faq.rst:199
 msgid "Big projects"
 msgstr ""
 
-#: ../../../faq.rst:203
+#: ../../../faq.rst:202
 msgid "How do I host multiple projects on one custom domain?"
 msgstr ""
 
-#: ../../../faq.rst:205
+#: ../../../faq.rst:204
 msgid ""
 "We support the concept of subprojects, which allows multiple projects to "
 "share a single domain. If you add a subproject to a project, that "
@@ -333,113 +335,114 @@ msgid ""
 "domain."
 msgstr ""
 
-#: ../../../faq.rst:209
+#: ../../../faq.rst:208
 msgid ""
 "For example, Kombu is a subproject of Celery, so you can access it on the "
 "`celery.readthedocs.io` domain:"
 msgstr ""
 
-#: ../../../faq.rst:213
+#: ../../../faq.rst:212
 msgid "https://celery.readthedocs.io/projects/kombu/en/latest/"
 msgstr ""
 
-#: ../../../faq.rst:215
+#: ../../../faq.rst:214
 msgid "This also works the same for custom domains:"
 msgstr ""
 
-#: ../../../faq.rst:217
+#: ../../../faq.rst:216
 msgid "http://docs.celeryq.dev/projects/kombu/en/latest/"
 msgstr ""
 
-#: ../../../faq.rst:219
+#: ../../../faq.rst:218
 msgid "You can add subprojects in the project admin dashboard."
 msgstr ""
 
-#: ../../../faq.rst:221
+#: ../../../faq.rst:220
 msgid ""
 "For details on custom domains, see our documentation on :doc:`/custom-"
 "domains`."
 msgstr ""
 
-#: ../../../faq.rst:224
+#: ../../../faq.rst:223
 msgid "How do I support multiple languages of documentation?"
 msgstr ""
 
-#: ../../../faq.rst:226
+#: ../../../faq.rst:225
 msgid ""
-"Read the Docs supports multiple languages. See the section on :doc:"
-"`localization`."
+"Read the Docs supports multiple languages. See the section "
+"on :doc:`localization`."
 msgstr ""
 
-#: ../../../faq.rst:232
+#: ../../../faq.rst:231
 msgid "Sphinx"
 msgstr ""
 
-#: ../../../faq.rst:240
+#: ../../../faq.rst:239
 msgid "I want to use the Read the Docs theme"
 msgstr ""
 
-#: ../../../faq.rst:242
+#: ../../../faq.rst:241
 msgid ""
 "To use the Read the Docs theme, you have to specify that in your Sphinx's "
 "``conf.py`` file."
 msgstr ""
 
-#: ../../../faq.rst:245
+#: ../../../faq.rst:244
 msgid ""
-"Read the `sphinx-rtd-theme documentation <https://sphinx-rtd-theme."
-"readthedocs.io/en/stable/installing.html>`_ for instructions to enable it in "
-"your Sphinx project."
+"Read the `sphinx-rtd-theme documentation <https://sphinx-rtd-"
+"theme.readthedocs.io/en/stable/installing.html>`_ for instructions to enable "
+"it in your Sphinx project."
 msgstr ""
 
-#: ../../../faq.rst:250
+#: ../../../faq.rst:249
 msgid "Image scaling doesn't work in my documentation"
 msgstr ""
 
-#: ../../../faq.rst:252
+#: ../../../faq.rst:251
 msgid ""
 "Image scaling in ``docutils`` depends on ``Pillow``. If you notice that "
 "image scaling is not working properly on your Sphinx project, you may need "
-"to add ``Pillow`` to your requirements to fix this issue. Read more about :"
-"doc:`guides/reproducible-builds` to define your dependencies in a "
+"to add ``Pillow`` to your requirements to fix this issue. Read more "
+"about :doc:`guides/reproducible-builds` to define your dependencies in a "
 "``requirements.txt`` file."
 msgstr ""
 
-#: ../../../faq.rst:258
+#: ../../../faq.rst:257
 msgid "Python"
 msgstr ""
 
-#: ../../../faq.rst:261
+#: ../../../faq.rst:260
 msgid ""
 "Can I document a Python package that is not at the root of my repository?"
 msgstr ""
 
-#: ../../../faq.rst:263
+#: ../../../faq.rst:262
 msgid ""
 "Yes. The most convenient way to access a Python package for example via "
-"`Sphinx's autoapi`_ in your documentation is to use the ``python.install."
-"method: pip`` (:ref:`config-file/v2:python.install`) configuration key."
+"`Sphinx's autoapi`_ in your documentation is to use the "
+"``python.install.method: pip`` (:ref:`config-file/v2:python.install`) "
+"configuration key."
 msgstr ""
 
-#: ../../../faq.rst:267
+#: ../../../faq.rst:266
 msgid ""
 "This configuration will tell Read the Docs to install your package in the "
 "virtual environment used to build your documentation so your documentation "
-"tool can access to it."
+"tool can access it."
 msgstr ""
 
-#: ../../../faq.rst:274
+#: ../../../faq.rst:273
 msgid "Does Read the Docs work well with \"legible\" docstrings?"
 msgstr ""
 
-#: ../../../faq.rst:276
+#: ../../../faq.rst:275
 msgid ""
 "Yes. One criticism of Sphinx is that its annotated docstrings are too dense "
 "and difficult for humans to read. In response, many projects have adopted "
 "customized docstring styles that are simultaneously informative and legible. "
 "The `NumPy <https://numpydoc.readthedocs.io/en/latest/format.html#docstring-"
-"standard>`__ and `Google <https://google.github.io/styleguide/pyguide."
-"html#38-comments-and-docstrings>`__ styles are two popular docstring "
+"standard>`__ and `Google <https://google.github.io/styleguide/"
+"pyguide.html#38-comments-and-docstrings>`__ styles are two popular docstring "
 "formats.  Fortunately, the default Read the Docs theme handles both formats "
 "just fine, provided your ``conf.py`` specifies an appropriate Sphinx "
 "extension that knows how to convert your customized docstrings.  Two such "
@@ -450,62 +453,62 @@ msgid ""
 "a bit better with the default theme."
 msgstr ""
 
-#: ../../../faq.rst:295
+#: ../../../faq.rst:294
 msgid ""
 "To use these extensions you need to specify the dependencies on your project "
 "by following this :doc:`guide </guides/reproducible-builds>`."
 msgstr ""
 
-#: ../../../faq.rst:300
+#: ../../../faq.rst:299
 msgid "I need to install a package in a environment with pinned versions"
 msgstr ""
 
-#: ../../../faq.rst:302
+#: ../../../faq.rst:301
 msgid ""
 "If you'd like to pin your dependencies outside the package, you can add this "
 "line to your requirements or environment file (if you are using Conda)."
 msgstr ""
 
-#: ../../../faq.rst:305
+#: ../../../faq.rst:304
 msgid "In your ``requirements.txt`` file::"
 msgstr ""
 
-#: ../../../faq.rst:307
+#: ../../../faq.rst:306
 msgid ""
 "# path to the directory containing setup.py relative to the project root\n"
 "-e ."
 msgstr ""
 
-#: ../../../faq.rst:310
+#: ../../../faq.rst:309
 msgid "In your Conda environment file (``environment.yml``)::"
 msgstr ""
 
-#: ../../../faq.rst:312
+#: ../../../faq.rst:311
 msgid ""
 "# path to the directory containing setup.py relative to the environment "
 "file\n"
 "-e .."
 msgstr ""
 
-#: ../../../faq.rst:317
+#: ../../../faq.rst:316
 msgid "Other documentation frameworks"
 msgstr ""
 
-#: ../../../faq.rst:320
+#: ../../../faq.rst:319
 msgid "How can I deploy Jupyter Book projects on Read the Docs?"
 msgstr ""
 
-#: ../../../faq.rst:322
+#: ../../../faq.rst:321
 msgid "According to `its own documentation <https://jupyterbook.org/>`_,"
 msgstr ""
 
-#: ../../../faq.rst:324
+#: ../../../faq.rst:323
 msgid ""
 "Jupyter Book is an open source project for building beautiful, publication-"
 "quality books and documents from computational material."
 msgstr ""
 
-#: ../../../faq.rst:327
+#: ../../../faq.rst:326
 msgid ""
 "Even though `Jupyter Book leverages Sphinx \"for almost everything that it "
 "does\" <https://jupyterbook.org/explain/sphinx.html#jupyter-book-is-a-"
@@ -515,18 +518,18 @@ msgid ""
 "Jupyter Book work on Read the Docs."
 msgstr ""
 
-#: ../../../faq.rst:334
+#: ../../../faq.rst:333
 msgid ""
 "As described in :doc:`the official documentation <jupyterbook:publish/"
 "readthedocs>`, you can manually convert your Jupyter Book project to Sphinx "
 "with the following configuration:"
 msgstr ""
 
-#: ../../../faq.rst:337
+#: ../../../faq.rst:336
 msgid ".readthedocs.yaml"
 msgstr ""
 
-#: ../../../faq.rst:337
+#: ../../../faq.rst:336
 msgid ""
 " build:\n"
 "     jobs:\n"
