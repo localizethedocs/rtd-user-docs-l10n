@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Read the Docs user documentation latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-26 15:48+0000\n"
+"POT-Creation-Date: 2026-12-21 18:09+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -109,7 +109,7 @@ msgstr ""
 msgid "Retrieve a list of all Read the Docs projects."
 msgstr ""
 
-#: ../../../api/v2.rst:59 ../../../api/v2.rst:239 ../../../api/v2.rst:342
+#: ../../../api/v2.rst:59 ../../../api/v2.rst:239 ../../../api/v2.rst:343
 msgid "**Example request**:"
 msgstr ""
 
@@ -132,7 +132,7 @@ msgid ""
 msgstr ""
 
 #: ../../../api/v2.rst:0
-msgid "Response JSON Object"
+msgid "Request JSON Object"
 msgstr ""
 
 #: ../../../api/v2.rst:76
@@ -238,7 +238,7 @@ msgstr ""
 msgid "Status Codes"
 msgstr ""
 
-#: ../../../api/v2.rst:123 ../../../api/v2.rst:217 ../../../api/v2.rst:320
+#: ../../../api/v2.rst:123 ../../../api/v2.rst:217 ../../../api/v2.rst:321
 msgid "no error"
 msgstr ""
 
@@ -455,26 +455,28 @@ msgid "Total number of Builds."
 msgstr ""
 
 #: ../../../api/v2.rst:259
-msgid "Array of ``Build`` objects."
-msgstr ""
-
-#: ../../../api/v2.rst:261
-msgid "Narrow to builds for a specific ``Project``"
+msgid ""
+"Array of ``Build`` objects, without their ``commands``. Use the build detail "
+"endpoint to get the commands of a build."
 msgstr ""
 
 #: ../../../api/v2.rst:262
+msgid "Narrow to builds for a specific ``Project``"
+msgstr ""
+
+#: ../../../api/v2.rst:263
 msgid "Narrow to builds for a specific ``commit``"
 msgstr ""
 
-#: ../../../api/v2.rst:265
+#: ../../../api/v2.rst:266
 msgid "Build detail"
 msgstr ""
 
-#: ../../../api/v2.rst:269
+#: ../../../api/v2.rst:270
 msgid "Retrieve details of a single build."
 msgstr ""
 
-#: ../../../api/v2.rst:271
+#: ../../../api/v2.rst:272
 msgid ""
 "{\n"
 "    \"id\": 7367364,\n"
@@ -509,166 +511,166 @@ msgid ""
 "}"
 msgstr ""
 
-#: ../../../api/v2.rst:305
+#: ../../../api/v2.rst:306
 msgid "The ID of the build"
 msgstr ""
 
-#: ../../../api/v2.rst:306
+#: ../../../api/v2.rst:307
 msgid "The ISO-8601 datetime of the build."
 msgstr ""
 
-#: ../../../api/v2.rst:307
+#: ../../../api/v2.rst:308
 msgid "The length of the build in seconds."
 msgstr ""
 
-#: ../../../api/v2.rst:308
+#: ../../../api/v2.rst:309
 msgid "The type of the build (one of \"html\", \"pdf\", \"epub\")"
 msgstr ""
 
-#: ../../../api/v2.rst:309
+#: ../../../api/v2.rst:310
 msgid ""
 "The state of the build (one of \"triggered\", \"building\", \"installing\", "
 "\"cloning\", or \"finished\")"
 msgstr ""
 
-#: ../../../api/v2.rst:310
+#: ../../../api/v2.rst:311
 msgid "Whether the build was successful"
 msgstr ""
 
-#: ../../../api/v2.rst:311
+#: ../../../api/v2.rst:312
 msgid "An error message if the build was unsuccessful"
 msgstr ""
 
-#: ../../../api/v2.rst:312
+#: ../../../api/v2.rst:313
 msgid "A version control identifier for this build (eg. the commit hash)"
 msgstr ""
 
-#: ../../../api/v2.rst:313
+#: ../../../api/v2.rst:314
 msgid "The canonical URL of the build docs"
 msgstr ""
 
-#: ../../../api/v2.rst:314
+#: ../../../api/v2.rst:315
 msgid "The ID of the project being built"
 msgstr ""
 
-#: ../../../api/v2.rst:315
+#: ../../../api/v2.rst:316
 msgid "The slug for the project being built"
 msgstr ""
 
-#: ../../../api/v2.rst:316
+#: ../../../api/v2.rst:317
 msgid "The ID of the version of the project being built"
 msgstr ""
 
-#: ../../../api/v2.rst:317
+#: ../../../api/v2.rst:318
 msgid "The slug for the version of the project being built"
 msgstr ""
 
-#: ../../../api/v2.rst:318
+#: ../../../api/v2.rst:319
 msgid "Array of commands for the build with details including output."
 msgstr ""
 
-#: ../../../api/v2.rst:321
+#: ../../../api/v2.rst:322
 msgid "There is no ``Build`` with this ID"
 msgstr ""
 
-#: ../../../api/v2.rst:323
+#: ../../../api/v2.rst:324
 msgid ""
 "Some fields primarily used for UI elements in Read the Docs are omitted."
 msgstr ""
 
-#: ../../../api/v2.rst:327
+#: ../../../api/v2.rst:328
 msgid "Embed"
 msgstr ""
 
-#: ../../../api/v2.rst:331
+#: ../../../api/v2.rst:332
 msgid ""
 "The embed API v2 has been deprecated and is no longer available. "
 "Use :ref:`embed API v3 <api/v3:embed>` instead."
 msgstr ""
 
-#: ../../../api/v2.rst:335
+#: ../../../api/v2.rst:336
 msgid "Retrieve HTML-formatted content from documentation page or section."
 msgstr ""
 
-#: ../../../api/v2.rst:339
+#: ../../../api/v2.rst:340
 msgid ""
 "The content will be returned as is, without any sanitization or escaping. "
 "You should not include content from arbitrary projects, or projects you do "
 "not trust."
 msgstr ""
 
-#: ../../../api/v2.rst:347
+#: ../../../api/v2.rst:348
 msgid ""
 "curl https://app.readthedocs.org/api/v2/embed/?url=https://"
 "docs.readthedocs.com/platform/stable/reference/features.html"
 msgstr ""
 
-#: ../../../api/v2.rst:348
+#: ../../../api/v2.rst:349
 msgid "HTML content of the section."
 msgstr ""
 
-#: ../../../api/v2.rst:349
+#: ../../../api/v2.rst:350
 msgid "section's headers in the document."
 msgstr ""
 
-#: ../../../api/v2.rst:350
+#: ../../../api/v2.rst:351
 msgid "URL of the document."
 msgstr ""
 
-#: ../../../api/v2.rst:351
+#: ../../../api/v2.rst:352
 msgid "meta data of the requested section."
 msgstr ""
 
-#: ../../../api/v2.rst:353
+#: ../../../api/v2.rst:354
 msgid "Read the Docs project's slug."
 msgstr ""
 
-#: ../../../api/v2.rst:354
+#: ../../../api/v2.rst:355
 msgid "document to fetch content from."
 msgstr ""
 
-#: ../../../api/v2.rst:356
+#: ../../../api/v2.rst:357
 msgid "*optional* Read the Docs version's slug (default: ``latest``)."
 msgstr ""
 
-#: ../../../api/v2.rst:357
+#: ../../../api/v2.rst:358
 msgid "*optional* section within the document to fetch."
 msgstr ""
 
-#: ../../../api/v2.rst:358
+#: ../../../api/v2.rst:359
 msgid "*optional* full path to the document including extension."
 msgstr ""
 
-#: ../../../api/v2.rst:360
+#: ../../../api/v2.rst:361
 msgid "full URL of the document (and section) to fetch content from."
 msgstr ""
 
-#: ../../../api/v2.rst:364
+#: ../../../api/v2.rst:365
 msgid ""
 "You can call this endpoint by sending at least ``project`` and ``doc`` *or* "
 "``url`` attribute."
 msgstr ""
 
-#: ../../../api/v2.rst:368
+#: ../../../api/v2.rst:369
 msgid "Undocumented resources and endpoints"
 msgstr ""
 
-#: ../../../api/v2.rst:370
+#: ../../../api/v2.rst:371
 msgid ""
 "There are some undocumented endpoints in the API. These should not be used "
 "and could change at any time. These include:"
 msgstr ""
 
-#: ../../../api/v2.rst:374
+#: ../../../api/v2.rst:375
 msgid ""
 "Endpoints for returning footer and version data to be injected into docs. "
 "(``/api/v2/footer_html``)"
 msgstr ""
 
-#: ../../../api/v2.rst:376
+#: ../../../api/v2.rst:377
 msgid "Endpoints used for advertising (``/api/v2/sustainability/``)"
 msgstr ""
 
-#: ../../../api/v2.rst:377
+#: ../../../api/v2.rst:378
 msgid "Any other endpoints not detailed above."
 msgstr ""

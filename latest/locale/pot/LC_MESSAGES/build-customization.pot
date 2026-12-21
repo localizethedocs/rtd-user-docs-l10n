@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Read the Docs user documentation latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-26 15:48+0000\n"
+"POT-Creation-Date: 2026-12-21 18:09+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -144,12 +144,12 @@ msgstr ""
 #: ../../../build-customization.rst:244 ../../../build-customization.rst:264
 #: ../../../build-customization.rst:285 ../../../build-customization.rst:309
 #: ../../../build-customization.rst:329 ../../../build-customization.rst:349
-#: ../../../build-customization.rst:381 ../../../build-customization.rst:405
-#: ../../../build-customization.rst:440 ../../../build-customization.rst:472
-#: ../../../build-customization.rst:498 ../../../build-customization.rst:530
-#: ../../../build-customization.rst:555 ../../../build-customization.rst:577
-#: ../../../build-customization.rst:596 ../../../build-customization.rst:617
-#: ../../../build-customization.rst:648
+#: ../../../build-customization.rst:381 ../../../build-customization.rst:409
+#: ../../../build-customization.rst:446 ../../../build-customization.rst:478
+#: ../../../build-customization.rst:504 ../../../build-customization.rst:536
+#: ../../../build-customization.rst:561 ../../../build-customization.rst:583
+#: ../../../build-customization.rst:602 ../../../build-customization.rst:623
+#: ../../../build-customization.rst:654
 msgid ".readthedocs.yaml"
 msgstr ""
 
@@ -369,9 +369,9 @@ msgstr ""
 
 #: ../../../build-customization.rst:178
 msgid ""
-"To enable this feature, go to your project's :term:`dashboard` and "
-"update :menuselection:`Settings --> Custom Git checkout commands`. Enter one "
-"command per line."
+"To enable this feature, go to your project's :menuselection:`Settings` and "
+"update the :guilabel:`Git checkout command` field. Enter one command per "
+"line."
 msgstr ""
 
 #: ../../../build-customization.rst:184
@@ -657,40 +657,51 @@ msgstr ""
 
 #: ../../../build-customization.rst:401
 msgid ""
-"Projects managed with `Poetry <https://python-poetry.org/>`__, can use the "
-"``post_create_environment`` user-defined job to use Poetry for installing "
-"Python dependencies. Take a look at the following example:"
+"Projects managed with `Poetry <https://python-poetry.org/>`__ can use the "
+"``post_create_environment`` and ``post_install`` user-defined jobs to "
+"install Python dependencies with Poetry."
 msgstr ""
 
-#: ../../../build-customization.rst:405
+#: ../../../build-customization.rst:404
+msgid ""
+"Install Poetry in its own virtual environment, not in the one used to build "
+"your documentation. Otherwise ``poetry install`` can upgrade Poetry's own "
+"dependencies while it's running, and the build fails with errors that are "
+"hard to trace. Take a look at the following example:"
+msgstr ""
+
+#: ../../../build-customization.rst:409
 msgid ""
 "version: 2\n"
 "\n"
 "build:\n"
-"  os: \"ubuntu-22.04\"\n"
+"  os: \"ubuntu-24.04\"\n"
 "  tools:\n"
 "    python: \"3.14\"\n"
 "  jobs:\n"
-"    post_install:\n"
-"      # Install poetry\n"
+"    post_create_environment:\n"
+"      # Install Poetry in its own virtual environment\n"
 "      # https://python-poetry.org/docs/#installing-manually\n"
-"      - pip install poetry\n"
+"      - python -m venv $HOME/poetry\n"
+"      - $HOME/poetry/bin/pip install poetry\n"
+"    post_install:\n"
 "      # Install dependencies with 'docs' dependency group\n"
 "      # https://python-poetry.org/docs/managing-dependencies/#dependency-"
 "groups\n"
 "      # VIRTUAL_ENV needs to be set manually for now.\n"
 "      # See https://github.com/readthedocs/readthedocs.org/pull/11152/\n"
-"      - VIRTUAL_ENV=$READTHEDOCS_VIRTUALENV_PATH poetry install --with docs\n"
+"      - VIRTUAL_ENV=$READTHEDOCS_VIRTUALENV_PATH $HOME/poetry/bin/poetry "
+"install --with docs\n"
 "\n"
 "sphinx:\n"
 "  configuration: docs/conf.py"
 msgstr ""
 
-#: ../../../build-customization.rst:430
+#: ../../../build-customization.rst:436
 msgid "Install dependencies with ``uv``"
 msgstr ""
 
-#: ../../../build-customization.rst:432
+#: ../../../build-customization.rst:438
 msgid ""
 "Read the Docs supports `uv <https://docs.astral.sh/uv/>`__ natively in "
 "``python.install``. Projects using uv can use the configuration methods "
@@ -698,13 +709,13 @@ msgid ""
 "``build.jobs``."
 msgstr ""
 
-#: ../../../build-customization.rst:437
+#: ../../../build-customization.rst:443
 msgid ""
 "The following example uses ``uv sync`` with a dependency group named "
 "``docs``. If a ``uv.lock`` file exists, it is respected."
 msgstr ""
 
-#: ../../../build-customization.rst:440
+#: ../../../build-customization.rst:446
 msgid ""
 "version: 2\n"
 "\n"
@@ -724,31 +735,31 @@ msgid ""
 "    configuration: docs/conf.py"
 msgstr ""
 
-#: ../../../build-customization.rst:460
+#: ../../../build-customization.rst:466
 msgid ""
 "Use ``build.jobs`` only when you need an advanced uv workflow that isn't "
 "covered by ``python.install``, such as adding specific arguments to the "
 "``uv`` command."
 msgstr ""
 
-#: ../../../build-customization.rst:464
+#: ../../../build-customization.rst:470
 msgid "Install dependencies from Dependency Groups"
 msgstr ""
 
-#: ../../../build-customization.rst:466
+#: ../../../build-customization.rst:472
 msgid ""
 "Python `Dependency Groups <https://packaging.python.org/en/latest/"
 "specifications/dependency-groups/>`_ are a way of storing lists of "
 "dependencies in your ``pyproject.toml``."
 msgstr ""
 
-#: ../../../build-customization.rst:469
+#: ../../../build-customization.rst:475
 msgid ""
 "``pip`` version 25.1+ as well as many other tools support Dependency Groups. "
 "This example uses ``pip`` and installs from a group named ``docs``:"
 msgstr ""
 
-#: ../../../build-customization.rst:472
+#: ../../../build-customization.rst:478
 msgid ""
 "version: 2\n"
 "\n"
@@ -764,25 +775,25 @@ msgid ""
 "         - pip install --group 'docs'"
 msgstr ""
 
-#: ../../../build-customization.rst:487
+#: ../../../build-customization.rst:493
 msgid ""
 "For more information on relevant ``pip`` usage, see the `pip user guide on "
 "Dependency Groups <https://pip.pypa.io/en/stable/user_guide/#dependency-"
 "groups>`_."
 msgstr ""
 
-#: ../../../build-customization.rst:491
+#: ../../../build-customization.rst:497
 msgid "Install dependencies with ``pixi``"
 msgstr ""
 
-#: ../../../build-customization.rst:493
+#: ../../../build-customization.rst:499
 msgid ""
 "Projects can use `pixi <https://github.com/prefix-dev/pixi/>`__, to install "
 "Python dependencies, usually reducing the time taken to install compared to "
 "conda or pip. Take a look at the following example:"
 msgstr ""
 
-#: ../../../build-customization.rst:498
+#: ../../../build-customization.rst:504
 msgid ""
 "version: 2\n"
 "\n"
@@ -804,17 +815,17 @@ msgid ""
 "$READTHEDOCS_OUTPUT/html"
 msgstr ""
 
-#: ../../../build-customization.rst:519
+#: ../../../build-customization.rst:525
 msgid ""
 "MkDocs projects could use ``NO_COLOR=1 pixi run -e docs mkdocs build --"
 "strict --site-dir $READTHEDOCS_OUTPUT/html`` instead."
 msgstr ""
 
-#: ../../../build-customization.rst:522
+#: ../../../build-customization.rst:528
 msgid "Update Conda version"
 msgstr ""
 
-#: ../../../build-customization.rst:524
+#: ../../../build-customization.rst:530
 msgid ""
 "Projects using Conda may need to install the latest available version of "
 "Conda. This can be done by using the ``pre_create_environment`` user-defined "
@@ -822,7 +833,7 @@ msgid ""
 "following example:"
 msgstr ""
 
-#: ../../../build-customization.rst:530
+#: ../../../build-customization.rst:536
 msgid ""
 " version: 2\n"
 "\n"
@@ -841,11 +852,11 @@ msgid ""
 "   environment: environment.yml"
 msgstr ""
 
-#: ../../../build-customization.rst:550
+#: ../../../build-customization.rst:556
 msgid "Using Pelican"
 msgstr ""
 
-#: ../../../build-customization.rst:552
+#: ../../../build-customization.rst:558
 msgid ""
 "`Pelican <https://blog.getpelican.com/>`__ is a well-known static site "
 "generator that's commonly used for blogs and landing pages. If you are "
@@ -853,7 +864,7 @@ msgid ""
 "similar to the following:"
 msgstr ""
 
-#: ../../../build-customization.rst:555
+#: ../../../build-customization.rst:561
 msgid ""
 "version: 2\n"
 "build:\n"
@@ -869,18 +880,18 @@ msgid ""
 "$READTHEDOCS_OUTPUT/html/ docs/"
 msgstr ""
 
-#: ../../../build-customization.rst:572
+#: ../../../build-customization.rst:578
 msgid "Using Docsify"
 msgstr ""
 
-#: ../../../build-customization.rst:574
+#: ../../../build-customization.rst:580
 msgid ""
 "`Docsify <https://docsify.js.org/>`__ generates documentation websites on "
 "the fly, without the need to build static HTML. These projects can be built "
 "using a configuration file like this:"
 msgstr ""
 
-#: ../../../build-customization.rst:577
+#: ../../../build-customization.rst:583
 msgid ""
 "version: 2\n"
 "build:\n"
@@ -892,11 +903,11 @@ msgid ""
 "        - cp --recursive docs/* $READTHEDOCS_OUTPUT/html/"
 msgstr ""
 
-#: ../../../build-customization.rst:590
+#: ../../../build-customization.rst:596
 msgid "Using Asciidoc"
 msgstr ""
 
-#: ../../../build-customization.rst:592
+#: ../../../build-customization.rst:598
 msgid ""
 "`Asciidoctor <https://asciidoctor.org/>`__ is a fast processor for "
 "converting and generating documentation from AsciiDoc source. The "
@@ -905,7 +916,7 @@ msgid ""
 "Here is an example configuration file:"
 msgstr ""
 
-#: ../../../build-customization.rst:596
+#: ../../../build-customization.rst:602
 msgid ""
 "version: 2\n"
 "build:\n"
@@ -920,18 +931,18 @@ msgid ""
 "        - asciidoctor -D $READTHEDOCS_OUTPUT/html index.asciidoc"
 msgstr ""
 
-#: ../../../build-customization.rst:612
+#: ../../../build-customization.rst:618
 msgid "Using pydoctor"
 msgstr ""
 
-#: ../../../build-customization.rst:614
+#: ../../../build-customization.rst:620
 msgid ""
 "`Pydoctor <https://github.com/twisted/pydoctor>`_ is an easy-to-use "
 "standalone API documentation tool for Python. Here is an example "
 "configuration file:"
 msgstr ""
 
-#: ../../../build-customization.rst:617
+#: ../../../build-customization.rst:623
 msgid ""
 "version: 2\n"
 "build:\n"
@@ -952,25 +963,25 @@ msgid ""
 "            ./src/my_project"
 msgstr ""
 
-#: ../../../build-customization.rst:638
+#: ../../../build-customization.rst:644
 msgid "Generate text format with Sphinx"
 msgstr ""
 
-#: ../../../build-customization.rst:640
+#: ../../../build-customization.rst:646
 msgid ""
 "There might be various reasons why would you want to generate your "
 "documentation in `text` format (secondary to `html`). One of such reasons "
 "would be generating LLM friendly documentation."
 msgstr ""
 
-#: ../../../build-customization.rst:644
+#: ../../../build-customization.rst:650
 msgid ""
 "See the following example for how to add generation of additional `text` "
 "format to your existing documentation. Deviations from standard build "
 "configuration are highlighted/emphasized:"
 msgstr ""
 
-#: ../../../build-customization.rst:648
+#: ../../../build-customization.rst:654
 msgid ""
 "version: 2\n"
 "\n"
@@ -991,7 +1002,7 @@ msgid ""
 "      - sphinx-build -n -b text docs $READTHEDOCS_OUTPUT/html/"
 msgstr ""
 
-#: ../../../build-customization.rst:670
+#: ../../../build-customization.rst:676
 msgid ""
 "The generated ``.txt`` files will be placed in the `html` directory, "
 "together with ``.html`` files."
