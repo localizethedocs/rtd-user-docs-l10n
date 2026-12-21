@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-10-26 13:01:39 +0100",
-      "hash" : "9af61db775efca367133aca048584a60f7a5e669",
-      "title" : "Version: show duplicated version slug when renaming (#13438)"
+      "date" : "2026-12-17 14:17:03 -0800",
+      "hash" : "6bf287910ec97e59e3afed4451555150bd8c28c1",
+      "title" : "API v2: block unfiltered lists on Business and leave commands out of the build list (#13617)"
     }
   },
   "type" : "branch",

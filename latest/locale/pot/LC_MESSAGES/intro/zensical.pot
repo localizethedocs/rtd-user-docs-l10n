@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Read the Docs user documentation latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-26 15:48+0000\n"
+"POT-Creation-Date: 2026-12-21 18:09+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -84,11 +84,11 @@ msgid ""
 "see the official `Get started with Zensical`_ guide."
 msgstr ""
 
-#: ../../../intro/zensical.rst:55
+#: ../../../intro/zensical.rst:59
 msgid "Add a project on Community"
 msgstr ""
 
-#: ../../../intro/zensical.rst:63
+#: ../../../intro/zensical.rst:67
 msgid "Add a project on Business"
 msgstr ""
 
