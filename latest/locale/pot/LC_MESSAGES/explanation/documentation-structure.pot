@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Read the Docs user documentation latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-27 08:48+0000\n"
+"POT-Creation-Date: 2026-12-28 18:57+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -80,27 +80,43 @@ msgstr ""
 #: ../../../explanation/documentation-structure.rst:35
 msgid ""
 "The documentation you're reading is written using the Diátaxis framework. It "
-"has four major parts as summarized by this image:"
+"has four major parts:"
+msgstr ""
+
+#: ../../../explanation/documentation-structure.rst:38
+msgid "**Tutorials** teach a new user through a guided lesson."
+msgstr ""
+
+#: ../../../explanation/documentation-structure.rst:39
+msgid "**How-to guides** list the steps to complete a specific task."
 msgstr ""
 
 #: ../../../explanation/documentation-structure.rst:40
+msgid "**Reference** describes how things work, in full detail."
+msgstr ""
+
+#: ../../../explanation/documentation-structure.rst:41
+msgid "**Explanation** gives background and context for a topic."
+msgstr ""
+
+#: ../../../explanation/documentation-structure.rst:43
 msgid ""
 "We recommend that you read more about it in the `official Diátaxis "
 "documentation <https://diataxis.fr/>`_."
 msgstr ""
 
-#: ../../../explanation/documentation-structure.rst:43
+#: ../../../explanation/documentation-structure.rst:46
 msgid "Explaining the structure to your users"
 msgstr ""
 
-#: ../../../explanation/documentation-structure.rst:45
+#: ../../../explanation/documentation-structure.rst:48
 msgid ""
 "One of the benefits of Diátaxis is that it's a well-known structure, and "
 "users might already be familiar with it. As long as you stick to the "
 "structure, your users should be able to use existing experience to navigate."
 msgstr ""
 
-#: ../../../explanation/documentation-structure.rst:50
+#: ../../../explanation/documentation-structure.rst:53
 msgid ""
 "Using the names that are defined (eg. Tutorials, Explanation) in a user-"
 "facing way also helps here."

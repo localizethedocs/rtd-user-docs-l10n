@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-10-26 13:01:39 +0100",
-      "hash" : "9af61db775efca367133aca048584a60f7a5e669",
-      "title" : "Version: show duplicated version slug when renaming (#13438)"
+      "date" : "2026-12-28 12:19:46 -0500",
+      "hash" : "adacc240b47205e4aab0ce271b09821630c3c19b",
+      "title" : "Webhooks: support SHA-256 commit hashes from GitLab (#13577)"
     }
   },
   "type" : "branch",
